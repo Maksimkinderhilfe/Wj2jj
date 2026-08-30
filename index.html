@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+<title>DJ BREEZE | Official</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span>◉</span> DJ BREEZE</div>
+  <nav>
+    <a href="#home">🎧 Home</a>
+    <a href="#wunschbox">🎵 Wunschbox</a>
+    <a href="#birthday">🎂 Birthday</a>
+    <a href="#events">📅 Events</a>
+    <a href="#about">👤 Über mich</a>
+    <button class="login-nav" id="adminOpen">🔐 DJ Login</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <p class="tag">OFFICIAL DJ BREEZE PLATFORM</p>
+  <h1>TURN UP<br>THE <em>NIGHT.</em></h1>
+  <p class="intro">Musik · Events · Gute Stimmung 🎧</p>
+  <div class="live-card">
+    <small>● LIVE MUSIC STATUS</small>
+    <strong>🎵 DJ BREEZE – Bereit für das nächste Set</strong>
+  </div>
+</section>
+
+<section class="info-grid">
+  <article class="card"><div class="icon">🕒</div><h2>Nächste DJ-Zeit</h2><p id="schedule">Wird geladen …</p><span>Jeden Samstag · 19:00–22:00 Uhr</span></article>
+  <article class="card"><div class="icon">🍦</div><h2>Eismaschine</h2><p>Mitfahren zur Eismaschine</p><strong>5 € pro Person</strong></article>
+  <article class="card"><div class="icon">📢</div><h2>Live-Infos</h2><p>Alle aktuellen Infos findest du hier auf der DJ-BREEZE-Plattform.</p></article>
+</section>
+
+<section id="wunschbox">
+  <p class="tag">MAKE A REQUEST</p><h2>🎵 Wunschbox</h2><p>Welchen Song möchtest du hören?</p>
+  <form id="requestForm" class="form">
+    <input id="song" placeholder="Songname" required>
+    <input id="artist" placeholder="Künstler (optional)">
+    <button type="submit">Song wünschen →</button>
+  </form><p id="requestMessage" class="message"></p>
+</section>
+
+<section id="birthday" class="birthday">
+  <p class="tag">SPECIAL MOMENT</p><h2>🎂 Birthday Room</h2>
+  <p>Gib den Namen ein und starte die Birthday-Celebration!</p>
+  <div class="form"><input id="birthdayName" placeholder="Name des Geburtstagskindes"><button id="birthdayButton">🎉 Happy Birthday starten</button></div>
+  <div id="birthdayResult"></div>
+</section>
+
+<section id="events">
+  <p class="tag">EVENTS</p><h2>📅 Wann läuft DJ BREEZE?</h2>
+  <p>Die regelmäßigen Sets finden jeden Samstag von <strong>19:00 bis 22:00 Uhr</strong> statt – aktuell geplant bis Januar.</p>
+</section>
+
+<section id="about">
+  <p class="tag">ABOUT</p><h2>👤 Über DJ BREEZE</h2>
+  <p>Willkommen auf der offiziellen DJ-BREEZE-Plattform. Hier findest du Musik, Wünsche, Events und besondere Momente an einem Ort.</p>
+</section>
+</main>
+
+<footer><div class="footer-logo">◉ DJ BREEZE</div><p>Diese Website wurde gecodet und designed von <strong>Maksim Noel B.</strong></p></footer>
+
+<!-- Admin login modal -->
+<div id="loginModal" class="modal hidden">
+ <div class="modal-box">
+  <button class="x" id="closeModal">×</button>
+  <p class="tag">PRIVATE ACCESS</p><h2>🔐 DJ LOGIN</h2>
+  <input type="password" id="adminPassword" placeholder="Passwort eingeben">
+  <button id="loginButton">DJ CONTROL ÖFFNEN →</button>
+  <p id="loginMessage" class="message"></p>
+ </div>
+</div>
+
+<!-- Private area is not part of the public navigation -->
+<div id="adminPanel" class="modal hidden">
+ <div class="modal-box admin-box">
+  <button class="x" id="closeAdmin">×</button>
+  <p class="tag">DJ BREEZE PRIVATE</p><h2>👑 DJ CONTROL</h2>
+  <p>Willkommen im privaten Control-Bereich.</p>
+  <div class="admin-actions">
+   <button onclick="alert('🎵 Now Playing wird später mit der App und Datenbank verbunden!')">🎵 Now Playing</button>
+   <button onclick="alert('📢 Ansagen werden später live synchronisiert!')">📢 Ansagen</button>
+   <button onclick="alert('🚫 Songverbote werden später mit der Datenbank gespeichert!')">🚫 Songverbote</button>
+  </div>
+  <p class="small">Dieser Bereich wird später mit der DJ-BREEZE-App verbunden.</p>
+ </div>
+</div>
+
+<script src="/app.js"></script>
+</body></html>
